@@ -14,6 +14,9 @@ VFD(蛍光表示管）時計 OEVFC-1について情報をまとめています�
 * 表示明るさの自動補正
 * USB Type-Cによる電源供給
 
+## 操作方法
+操作方法は[こちら](https://github.com/jp7dki/OEVFC-1/wiki/)
+
 ## 技術情報
 技術情報は[こちら](https://github.com/jp7dki/OEVFC-1)にまとめています。
 
