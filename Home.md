@@ -15,7 +15,7 @@ VFD(蛍光表示管）時計 OEVFC-1について情報をまとめています�
 * USB Type-Cによる電源供給
 
 ## 操作方法
-操作方法は[こちら](https://github.com/jp7dki/OEVFC-1/wiki/)
+操作方法は[こちら](https://github.com/jp7dki/OEVFC-1/wiki/操作方法)
 
 ## 技術情報
 技術情報は[こちら](https://github.com/jp7dki/OEVFC-1)にまとめています。
